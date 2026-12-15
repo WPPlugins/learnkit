@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "learnkit/countdown",
+	"title": "Enrollment Countdown",
+	"category": "learnkit",
+	"icon": "clock",
+	"description": "Countdown timer to a course start date or custom date.",
+	"textdomain": "learnkit",
+	"attributes": {
+		"courseId":      { "type": "number", "default": 0 },
+		"customDate":    { "type": "string", "default": "" },
+		"expireMessage": { "type": "string", "default": "Enrollment has closed." },
+		"showLabels":    { "type": "boolean","default": true }
+	},
+	"supports": { "html": false, "align": true }
+}

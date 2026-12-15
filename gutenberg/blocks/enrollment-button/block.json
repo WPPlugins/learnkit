@@ -1,0 +1,16 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "learnkit/enrollment-button",
+	"title": "Enrollment Button",
+	"category": "learnkit",
+	"icon": "button",
+	"description": "Smart enrollment button that adapts to the user's enrollment state.",
+	"keywords": ["enroll", "button", "lms"],
+	"textdomain": "learnkit",
+	"attributes": {
+		"courseId":    { "type": "number", "default": 0 },
+		"visibility":  { "type": "string", "default": "all" }
+	},
+	"supports": { "html": false, "align": true }
+}

@@ -1,0 +1,10 @@
+/**
+ * LearnKit — "Load LearnKit Font" off: LearnKit views use the theme font.
+ */
+
+body.lk-isolated-body,
+.lk-course-archive, .lk-single-course, .lk-player, .lk-wrap,
+body.lk-isolated-body h1, body.lk-isolated-body h2, body.lk-isolated-body h3,
+body.lk-isolated-body h4, body.lk-isolated-body h5, body.lk-isolated-body h6 {
+	font-family: inherit !important;
+}

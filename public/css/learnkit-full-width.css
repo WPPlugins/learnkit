@@ -1,0 +1,66 @@
+/**
+ * LearnKit — full-width LearnKit pages: hide the theme sidebar column.
+ */
+
+/* ── LearnKit: hide theme sidebar column ─────────────────────────── */
+body.learnkit-full-width #secondary,
+body.learnkit-full-width .widget-area,
+body.learnkit-full-width .sidebar,
+body.learnkit-full-width aside.sidebar,
+body.learnkit-full-width #sidebar,
+body.learnkit-full-width #sidebar-primary,
+body.learnkit-full-width #sidebar-secondary,
+body.learnkit-full-width .sidebar-area,
+body.learnkit-full-width .sidebar-container,
+body.learnkit-full-width .col-sidebar,
+body.learnkit-full-width .site-sidebar,
+body.learnkit-full-width .sidebar-primary,
+body.learnkit-full-width .sidebar-secondary,
+body.learnkit-full-width .right-sidebar,
+body.learnkit-full-width .left-sidebar,
+body.learnkit-full-width .ast-right-sidebar,
+body.learnkit-full-width .ast-left-sidebar,
+body.learnkit-full-width .nv-sidebar-wrap,
+body.learnkit-full-width .ocean-sidebar,
+body.learnkit-full-width .gp-sidebar,
+body.learnkit-full-width .wp-block-template-part[class*="sidebar"],
+body.learnkit-full-width [id="sidebar-widgets"],
+body.learnkit-full-width [id="right-sidebar"],
+body.learnkit-full-width [id="left-sidebar"] {
+	display: none !important;
+	width: 0 !important;
+	padding: 0 !important;
+	margin: 0 !important;
+}
+
+/* ── LearnKit: expand content column to full width ───────────────── */
+body.learnkit-full-width #primary,
+body.learnkit-full-width .content-area,
+body.learnkit-full-width #content,
+body.learnkit-full-width .site-main,
+body.learnkit-full-width .main-content,
+body.learnkit-full-width #main,
+body.learnkit-full-width .ast-article-wrapper,
+body.learnkit-full-width .nv-content-wrap,
+body.learnkit-full-width .ocean-content-area,
+body.learnkit-full-width .inside-article,
+body.learnkit-full-width .entry-content,
+body.learnkit-full-width #et-main-area,
+body.learnkit-full-width .fusion-content-area {
+	width: 100% !important;
+	max-width: 100% !important;
+	float: none !important;
+	flex: 0 0 100% !important;
+	flex-basis: 100% !important;
+	padding-right: 0 !important;
+	padding-left: 0 !important;
+}
+
+/* ── LearnKit: fix flex/grid containers that split into columns ───── */
+body.learnkit-full-width .site-content,
+body.learnkit-full-width #page-content,
+body.learnkit-full-width .content-wrap,
+body.learnkit-full-width .ast-container,
+body.learnkit-full-width .inside-page-header + .ast-container {
+	display: block !important;
+}

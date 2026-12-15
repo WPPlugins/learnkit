@@ -1,0 +1,18 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "learnkit/instructor-card",
+	"title": "Instructor Card",
+	"category": "learnkit",
+	"icon": "admin-users",
+	"description": "Displays the instructor for a course with avatar, name, and bio.",
+	"textdomain": "learnkit",
+	"attributes": {
+		"courseId":   { "type": "number",  "default": 0 },
+		"userId":     { "type": "number",  "default": 0 },
+		"showBio":    { "type": "boolean", "default": true },
+		"showStats":  { "type": "boolean", "default": true },
+		"avatarSize": { "type": "number",  "default": 80 }
+	},
+	"supports": { "html": false }
+}

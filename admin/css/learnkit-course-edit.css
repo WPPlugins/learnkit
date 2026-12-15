@@ -1,0 +1,59 @@
+/**
+ * LearnKit — course editor.
+ */
+
+.lk-btn-xs { padding: 3px 6px; font-size: 11px; line-height: 1.4; }
+.lk-batches-chevron.lk-chevron-up { transform: rotate(180deg); }
+
+/* Scoped to .lk-price-input-wrap / .lk-price-input — no global side effects.
+   Suppresses WP core's input[type=number]:focus box-shadow on the inner input
+   (which produces a double-ring inside the wrapper border) and moves the
+   focus state up to the wrapper via :focus-within for a single, modern ring. */
+.lk-price-input-wrap {
+	display: flex;
+	align-items: stretch;
+	border: 1.5px solid var(--lk-border, #e5e7eb);
+	border-radius: 6px;
+	overflow: hidden;
+	background: #fff;
+	transition: border-color .15s ease, box-shadow .15s ease;
+}
+.lk-price-input-wrap:hover { border-color: #cbd5e1; }
+.lk-price-input-wrap:focus-within {
+	border-color: var(--lk-primary, #6366f1);
+	box-shadow: 0 0 0 3px rgba(99, 102, 241, .15);
+}
+.lk-price-input-wrap.is-invalid { border-color: #dc2626; }
+.lk-price-input-wrap.is-invalid:focus-within {
+	box-shadow: 0 0 0 3px rgba(220, 38, 38, .15);
+}
+.lk-price-input-prefix {
+	display: inline-flex;
+	align-items: center;
+	padding: 0 12px;
+	background: var(--lk-bg, #f8fafc);
+	border-right: 1px solid var(--lk-border, #e5e7eb);
+	font-size: 13px;
+	color: var(--lk-text-muted, #64748b);
+	user-select: none;
+	line-height: 1;
+}
+.lk-price-input-wrap > .lk-price-input,
+.lk-price-input-wrap > .lk-price-input:focus,
+.lk-price-input-wrap > .lk-price-input:hover {
+	border: 0 !important;
+	outline: 0 !important;
+	box-shadow: none !important;
+	padding: 8px 12px;
+	margin: 0;
+	font-size: 13px;
+	line-height: 1.4;
+	width: 100%;
+	min-height: 36px;
+	background: transparent;
+	color: #0f172a;
+}
+.lk-price-input::placeholder { color: #94a3b8; }
+@media (max-width: 600px) {
+	.lk-price-input-wrap > .lk-price-input { font-size: 16px; } /* avoid iOS zoom on focus */
+}

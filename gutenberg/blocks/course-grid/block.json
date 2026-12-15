@@ -1,0 +1,22 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "learnkit/course-grid",
+	"version": "1.0.0",
+	"title": "Course Grid",
+	"category": "learnkit",
+	"icon": "grid-view",
+	"description": "Display a responsive grid of LearnKit courses.",
+	"keywords": ["course", "grid", "lms"],
+	"textdomain": "learnkit",
+	"attributes": {
+		"postsPerPage": { "type": "number",  "default": 6 },
+		"columns":      { "type": "number",  "default": 3 },
+		"cardStyle":    { "type": "string",  "default": "grid" },
+		"category":     { "type": "string",  "default": "" },
+		"orderby":      { "type": "string",  "default": "date" },
+		"showPagination":{ "type": "boolean", "default": true },
+		"visibility":   { "type": "string",  "default": "all" }
+	},
+	"supports": { "html": false, "align": ["wide", "full"] }
+}

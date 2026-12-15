@@ -1,0 +1,15 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "learnkit/progress-bar",
+	"title": "Course Progress Bar",
+	"category": "learnkit",
+	"icon": "chart-bar",
+	"description": "Shows the current user's progress in a course.",
+	"textdomain": "learnkit",
+	"attributes": {
+		"courseId":   { "type": "number", "default": 0 },
+		"visibility": { "type": "string", "default": "enrolled" }
+	},
+	"supports": { "html": false }
+}

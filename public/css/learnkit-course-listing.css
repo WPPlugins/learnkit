@@ -1,0 +1,7 @@
+/**
+ * LearnKit — course archive (default template): sidebar position. The
+ * courses-per-row rules are added inline from the settings.
+ */
+
+.lk-archive-layout--sidebar-right{grid-template-columns:1fr 240px;}.lk-archive-layout--sidebar-right .lk-filter-sidebar{order:2;}
+.lk-archive-layout--sidebar-none{grid-template-columns:1fr;}

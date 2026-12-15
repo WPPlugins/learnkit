@@ -1,0 +1,54 @@
+/**
+ * LearnKit — themed alert / confirm / select dialogs and toasts (window.learnkitUI).
+ */
+
+.lk-ui-modal{position:fixed;inset:0;z-index:100100;display:none;align-items:flex-start;justify-content:center;background:rgba(15,23,42,.55);padding:80px 16px 16px;}
+.lk-ui-modal[hidden]{display:none;}
+.lk-ui-modal.is-open{display:flex;}
+.lk-ui-modal__dialog{background:#fff;width:100%;max-width:460px;border-radius:12px;box-shadow:0 24px 60px rgba(15,23,42,.22);padding:22px 24px 18px;position:relative;max-height:80vh;overflow:auto;font-family:inherit;color:#0f172a;}
+.lk-ui-modal__close{position:absolute;top:8px;right:12px;background:transparent;border:0;font-size:22px;line-height:1;color:#94a3b8;cursor:pointer;padding:4px;}
+.lk-ui-modal__close:hover{color:#0f172a;}
+.lk-ui-modal__title{margin:0 0 10px;font-size:16px;font-weight:600;color:#0f172a;}
+.lk-ui-modal__body{font-size:13.5px;color:#475569;line-height:1.55;}
+.lk-ui-modal__body:empty{display:none;}
+.lk-ui-modal__list{margin-top:10px;display:flex;flex-direction:column;gap:6px;}
+.lk-ui-modal__list[hidden]{display:none;}
+.lk-ui-modal__opt{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border:1px solid #e5e7eb;border-radius:8px;background:#fff;cursor:pointer;text-align:left;font:inherit;color:#0f172a;transition:border-color .12s,background .12s;}
+.lk-ui-modal__opt:hover,.lk-ui-modal__opt.is-focus{border-color:#6c5ce7;background:#faf9ff;}
+.lk-ui-modal__opt-meta{font-size:12px;color:#64748b;}
+.lk-ui-modal__opt-tag{display:inline-block;padding:2px 7px;border-radius:999px;font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.4px;}
+.lk-ui-modal__opt-tag.ok{background:#d1fae5;color:#065f46;}
+.lk-ui-modal__opt-tag.warn{background:#fef3c7;color:#92400e;}
+.lk-ui-modal__actions{margin-top:18px;display:flex;justify-content:flex-end;gap:8px;}
+.lk-ui-modal__actions[hidden]{display:none;}
+.lk-ui-modal__cancel,.lk-ui-modal__ok{font:inherit;font-size:13px;font-weight:600;padding:8px 16px;border-radius:7px;cursor:pointer;border:1px solid transparent;}
+.lk-ui-modal__cancel{background:#fff;border-color:#e5e7eb;color:#475569;}
+.lk-ui-modal__cancel:hover{border-color:#cbd5e1;color:#0f172a;}
+.lk-ui-modal__ok{background:#6c5ce7;color:#fff;}
+.lk-ui-modal__ok:hover{background:#5a4ad1;}
+.lk-ui-modal.is-danger .lk-ui-modal__ok{background:#dc2626;}
+.lk-ui-modal.is-danger .lk-ui-modal__ok:hover{background:#b91c1c;}
+
+/* ── Toast stack ──────────────────────────────────────────────────────
+   Non-blocking notifications used in place of native `alert()` for
+   transient success/error/warning/processing states. */
+.lk-ui-toasts{position:fixed;top:60px;right:20px;z-index:100200;display:flex;flex-direction:column;gap:10px;pointer-events:none;}
+.lk-ui-toast{pointer-events:auto;min-width:260px;max-width:380px;display:flex;align-items:flex-start;gap:10px;padding:12px 14px;background:#fff;border:1px solid #e5e7eb;border-left:4px solid #6c5ce7;border-radius:10px;box-shadow:0 12px 32px rgba(15,23,42,.14);font:inherit;font-size:13.5px;color:#0f172a;opacity:0;transform:translateY(-6px);transition:opacity .18s ease,transform .18s ease;}
+.lk-ui-toast.is-in{opacity:1;transform:translateY(0);}
+.lk-ui-toast.is-out{opacity:0;transform:translateY(-6px);}
+.lk-ui-toast__icon{flex-shrink:0;width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#fff;}
+.lk-ui-toast__body{flex:1;min-width:0;line-height:1.45;}
+.lk-ui-toast__title{font-weight:600;color:#0f172a;}
+.lk-ui-toast__msg{color:#475569;font-size:12.5px;margin-top:2px;}
+.lk-ui-toast__close{background:transparent;border:0;color:#94a3b8;font-size:18px;line-height:1;cursor:pointer;padding:0 2px;}
+.lk-ui-toast__close:hover{color:#0f172a;}
+.lk-ui-toast--success{border-left-color:#10b981;}
+.lk-ui-toast--success .lk-ui-toast__icon{background:#10b981;}
+.lk-ui-toast--error{border-left-color:#dc2626;}
+.lk-ui-toast--error .lk-ui-toast__icon{background:#dc2626;}
+.lk-ui-toast--warning{border-left-color:#f59e0b;}
+.lk-ui-toast--warning .lk-ui-toast__icon{background:#f59e0b;}
+.lk-ui-toast--processing{border-left-color:#6c5ce7;}
+.lk-ui-toast--processing .lk-ui-toast__icon{background:#6c5ce7;animation:lkUiSpin 1s linear infinite;border-radius:50%;}
+@keyframes lkUiSpin{to{transform:rotate(360deg);}}
+@media (max-width:600px){.lk-ui-toasts{left:12px;right:12px;}.lk-ui-toast{max-width:none;}}

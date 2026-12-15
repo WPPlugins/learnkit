@@ -1,0 +1,16 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "learnkit/reviews",
+	"title": "Course Reviews",
+	"category": "learnkit",
+	"icon": "star-filled",
+	"description": "Display course reviews and aggregate rating.",
+	"textdomain": "learnkit",
+	"attributes": {
+		"courseId":     { "type": "number",  "default": 0 },
+		"limit":        { "type": "number",  "default": 5 },
+		"showSummary":  { "type": "boolean", "default": true }
+	},
+	"supports": { "html": false }
+}

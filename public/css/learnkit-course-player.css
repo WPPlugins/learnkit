@@ -1,0 +1,17 @@
+/**
+ * LearnKit — lesson player.
+ */
+
+/* Persistent checkmark colour for completed lessons in the sidebar. */
+.lk-ps-item.lk-ps-item--done .lk-lesson-icon,
+.lk-ps-check--done { color: #16a34a; }
+/* Lock-condition note below the lesson title. Always visible (not hover-only). */
+.lk-ps-lock-note {
+	display: block;
+	margin: 4px 0 0 26px;
+	font-size: 11.5px;
+	color: #b45309;
+	line-height: 1.3;
+}
+.lk-ps-item--locked .lk-ps-item-title--locked { color: #6b7280; }
+.lk-lesson-completed .lk-lesson-icon { color: #16a34a; }

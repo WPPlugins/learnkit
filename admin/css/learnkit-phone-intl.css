@@ -1,0 +1,26 @@
+/**
+ * LearnKit — international phone field (country picker + dial code).
+ */
+
+.lk-phone-intl{position:relative;display:flex;align-items:stretch;gap:0;border:1px solid #d1d5db;border-radius:7px;background:#fff;padding:2px;}
+.lk-phone-intl:focus-within{border-color:#6366f1;box-shadow:0 0 0 3px rgba(99,102,241,.15);}
+.lk-phone-intl__trigger{display:inline-flex;align-items:center;gap:4px;border:0;background:transparent;padding:0 8px;cursor:pointer;outline:none;border-radius:5px;}
+.lk-phone-intl__trigger:hover{background:#f3f4f6;}
+.lk-phone-intl__flag{font-size:18px;line-height:1;}
+.lk-phone-intl__chev{color:#9ca3af;font-size:10px;}
+.lk-phone-intl__dial{display:inline-flex;align-items:center;padding:0 8px;color:#475569;font-weight:600;font-size:13px;border-left:1px solid #e5e7eb;}
+.lk-phone-intl__local{flex:1;border:0;background:transparent;padding:9px 8px;font-size:14px;outline:none;min-width:0;border-left:1px solid #e5e7eb;margin-left:4px;}
+
+.lk-phone-intl__pop{position:absolute;top:calc(100% + 4px);left:0;width:300px;max-width:calc(100vw - 24px);background:#fff;border:1px solid #e5e7eb;border-radius:8px;box-shadow:0 12px 30px rgba(15,23,42,.15);z-index:100050;display:flex;flex-direction:column;overflow:hidden;}
+.lk-phone-intl__pop[hidden]{display:none;}
+.lk-phone-intl__search{margin:8px;padding:7px 10px;border:1px solid #d1d5db;border-radius:6px;font-size:13px;outline:none;}
+.lk-phone-intl__search:focus{border-color:#6366f1;}
+.lk-phone-intl__list{list-style:none;margin:0;padding:4px;max-height:280px;overflow-y:auto;}
+.lk-phone-intl__item{display:grid;grid-template-columns:24px 1fr auto;align-items:center;gap:8px;padding:7px 9px;border-radius:5px;font-size:13px;cursor:pointer;color:#0f172a;}
+.lk-phone-intl__item[hidden]{display:none;}
+.lk-phone-intl__item:hover,.lk-phone-intl__item.is-focus{background:#eef2ff;}
+.lk-phone-intl__item.is-selected{background:#e0e7ff;font-weight:600;}
+.lk-phone-intl__item-flag{font-size:16px;line-height:1;}
+.lk-phone-intl__item-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.lk-phone-intl__item-dial{color:#64748b;font-size:12px;font-variant-numeric:tabular-nums;}
+.lk-phone-intl__empty{padding:14px;text-align:center;color:#9ca3af;font-size:12.5px;}

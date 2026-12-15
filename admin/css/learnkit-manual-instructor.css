@@ -1,0 +1,45 @@
+/**
+ * LearnKit — Add Instructor modal.
+ */
+
+.lk-me-modal { position:fixed; inset:0; z-index:99999; display:none; align-items:flex-start; justify-content:center; background:rgba(15,23,42,.55); padding:60px 16px 16px; }
+.lk-me-modal.is-open { display:flex; }
+.lk-me-dialog { background:#fff; width:100%; max-width:540px; border-radius:12px; box-shadow:0 24px 60px rgba(0,0,0,.18); padding:24px 26px 22px; position:relative; max-height:88vh; overflow:auto; }
+.lk-me-close { position:absolute; top:8px; right:12px; background:transparent; border:0; font-size:24px; color:#64748b; cursor:pointer; }
+.lk-me-header h2 { margin:0 0 8px; font-size:18px; }
+.lk-me-step { display:none; }
+.lk-me-step.is-active { display:block; }
+.lk-me-label { display:block; font-size:12.5px; font-weight:600; color:#374151; margin:14px 0 6px; }
+.lk-me-search { position:relative; }
+.lk-me-search input { width:100%; box-sizing:border-box; padding:10px 12px; border:1px solid #d1d5db; border-radius:8px; font-size:14px; }
+.lk-me-suggest { position:absolute; top:100%; left:0; right:0; margin:4px 0 0; padding:4px; border:1px solid #e5e7eb; border-radius:8px; background:#fff; box-shadow:0 8px 22px rgba(0,0,0,.08); list-style:none; max-height:240px; overflow:auto; display:none; z-index:5; }
+.lk-me-suggest.is-open { display:block; }
+.lk-me-suggest li { padding:8px 10px; border-radius:6px; cursor:pointer; font-size:13px; }
+.lk-me-suggest li:hover, .lk-me-suggest li.is-focus { background:#eef2ff; }
+.lk-me-suggest li small { color:#6b7280; display:block; font-size:11.5px; }
+.lk-me-hint { font-size:12px; color:#9ca3af; margin:6px 0 0; }
+.lk-me-existing { display:flex; align-items:center; gap:10px; padding:10px 12px; margin:14px 0; background:#ecfdf5; border:1px solid #a7f3d0; border-radius:8px; }
+.lk-me-existing__icon { width:26px; height:26px; border-radius:50%; background:#10b981; color:#fff; font-weight:700; display:inline-flex; align-items:center; justify-content:center; }
+.lk-me-existing__info { flex:1; display:flex; flex-direction:column; }
+.lk-me-existing__info span { color:#475569; font-size:12px; }
+.lk-me-newform { margin-top:14px; padding:14px; background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; }
+.lk-me-newform h3 { margin:0 0 6px; font-size:14px; }
+.lk-me-row { margin-bottom:10px; }
+.lk-me-row input[type=text], .lk-me-row input[type=email], .lk-me-input { width:100%; box-sizing:border-box; padding:9px 11px; border:1px solid #d1d5db; border-radius:7px; font-size:13.5px; }
+.lk-me-pwd { display:flex; gap:6px; }
+.lk-me-pwd input { flex:1; padding:9px 11px; border:1px solid #d1d5db; border-radius:7px; font-size:13.5px; }
+.lk-me-check { display:flex; align-items:center; gap:6px; margin-top:6px; font-size:12px; color:#475569; }
+.lk-me-actions { margin-top:18px; display:flex; gap:10px; justify-content:flex-end; }
+.lk-me-notice { padding:10px 12px; border-radius:8px; font-size:13px; margin-bottom:8px; }
+.lk-me-notice.is-error   { background:#fef2f2; color:#b91c1c; border:1px solid #fecaca; }
+.lk-me-notice.is-success { background:#f0fdf4; color:#166534; border:1px solid #bbf7d0; }
+.lk-me-fielderr { color:#b91c1c; font-size:12px; margin:6px 0 0; }
+.lk-me-newform input:disabled, .lk-me-newform button:disabled { opacity:.55; cursor:not-allowed; }
+.lk-btn[disabled], .lk-btn:disabled { opacity:.55; cursor:not-allowed; pointer-events:none; }
+.lk-mi-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:10px; }
+.lk-mi-grid input[type=text], .lk-mi-grid input[type=date], .lk-mi-grid select { width:100%; box-sizing:border-box; padding:9px 11px; border:1px solid #d1d5db; border-radius:7px; font-size:13.5px; background:#fff; color:#0f172a; }
+.lk-mi-grid input:focus, .lk-mi-grid select:focus { border-color:#6c5ce7; outline:none; box-shadow:0 0 0 3px rgba(108,92,231,.15); }
+.lk-mi-btngroup { display:inline-flex; gap:6px; }
+.lk-mi-btn { padding:7px 14px; border:1px solid #d1d5db; border-radius:7px; background:#fff; color:#475569; font-size:13px; cursor:pointer; font-weight:500; transition:border-color .12s,color .12s,background .12s; }
+.lk-mi-btn:hover { border-color:#6c5ce7; color:#6c5ce7; }
+.lk-mi-btn.is-active { border-color:#6c5ce7; background:#f5f3ff; color:#4338ca; font-weight:600; }

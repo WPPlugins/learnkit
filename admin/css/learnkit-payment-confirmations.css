@@ -1,0 +1,188 @@
+/**
+ * LearnKit — Payment Confirmations Admin Page
+ */
+
+/* ── Page wrap ───────────────────────────────────────────────────────────── */
+.lk-pvc-wrap .wp-heading-inline {
+	margin-right: 10px;
+}
+
+.lk-pvc-total {
+	display: inline-block;
+	font-size: 13px;
+	color: #888;
+	vertical-align: middle;
+	margin-bottom: 4px;
+}
+
+/* ── Filter bar ──────────────────────────────────────────────────────────── */
+.lk-pvc-filter-bar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin: 12px 0 16px;
+	padding: 12px 14px;
+	background: #fff;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+}
+
+.lk-pvc-filter-bar input[type="search"],
+.lk-pvc-filter-bar select,
+.lk-pvc-filter-bar input[type="date"] {
+	height: 30px;
+	font-size: 13px;
+	padding: 0 8px;
+}
+
+/* ── Table ───────────────────────────────────────────────────────────────── */
+.lk-pvc-table td,
+.lk-pvc-table th {
+	vertical-align: middle;
+	font-size: 13px;
+	padding: 8px 6px;
+}
+
+.lk-muted {
+	color: #888;
+	font-size: 12px;
+}
+
+/* ── Receipt thumbnail ───────────────────────────────────────────────────── */
+.lk-pvc-thumb {
+	width: 48px;
+	height: 48px;
+	object-fit: cover;
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	cursor: zoom-in;
+	display: block;
+}
+
+/* ── Status badges ───────────────────────────────────────────────────────── */
+.lk-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 3px;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: .04em;
+	white-space: nowrap;
+}
+
+.lk-badge-warning  { background: #fff3cd; color: #856404; border: 1px solid #ffc107; }
+.lk-badge-success  { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+.lk-badge-danger   { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+.lk-badge-muted    { background: #e9ecef; color: #495057; border: 1px solid #dee2e6; }
+
+/* ── Action buttons ──────────────────────────────────────────────────────── */
+.lk-pvc-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	align-items: center;
+}
+
+.lk-pvc-approve { color: #155724 !important; border-color: #28a745 !important; }
+.lk-pvc-approve:hover { background: #d4edda !important; }
+
+.lk-pvc-reject  { color: #721c24 !important; border-color: #dc3545 !important; }
+.lk-pvc-reject:hover  { background: #f8d7da !important; }
+
+.lk-pvc-cancel  { color: #495057 !important; }
+.lk-pvc-fail    { color: #495057 !important; }
+
+.lk-pvc-note-icon {
+	color: #888;
+	cursor: help;
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+}
+
+/* ── Pagination ──────────────────────────────────────────────────────────── */
+.lk-pvc-pagination {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	margin-top: 16px;
+}
+
+.lk-pvc-page-btn {
+	display: inline-block;
+	min-width: 30px;
+	height: 30px;
+	line-height: 28px;
+	text-align: center;
+	padding: 0 8px;
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	background: #fff;
+	color: #0073aa;
+	text-decoration: none;
+	font-size: 13px;
+}
+
+.lk-pvc-page-btn.current,
+.lk-pvc-page-btn:hover {
+	background: #0073aa;
+	color: #fff;
+	border-color: #0073aa;
+}
+
+/* ── Modals ──────────────────────────────────────────────────────────────── */
+.lk-pvc-modal-overlay {
+	position: fixed;
+	inset: 0;
+	background: rgba(0,0,0,.55);
+	z-index: 100000;
+}
+
+.lk-pvc-modal-box {
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	z-index: 100001;
+	background: #fff;
+	border-radius: 6px;
+	padding: 20px;
+	box-shadow: 0 8px 40px rgba(0,0,0,.3);
+	max-width: 90vw;
+}
+
+.lk-pvc-modal-close {
+	position: absolute;
+	top: 8px;
+	right: 10px;
+	background: none;
+	border: none;
+	font-size: 22px;
+	cursor: pointer;
+	color: #555;
+	line-height: 1;
+	padding: 0;
+}
+
+#lk-pvc-receipt-img {
+	max-width: 70vw;
+	max-height: 75vh;
+	display: block;
+}
+
+.lk-pvc-note-box {
+	width: 420px;
+}
+
+.lk-pvc-note-box h3 {
+	margin: 0 0 12px;
+	padding-right: 24px;
+}
+
+/* ── Row state after action ──────────────────────────────────────────────── */
+.lk-pvc-row.lk-acting {
+	opacity: .5;
+	pointer-events: none;
+}

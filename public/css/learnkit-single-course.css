@@ -1,0 +1,5 @@
+/**
+ * LearnKit — course page.
+ */
+
+.lk-course-share{display:flex;align-items:center;gap:8px;margin-top:14px;flex-wrap:wrap;}.lk-course-share__label{font-weight:600;opacity:.85;}.lk-course-share__btn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:inherit;cursor:pointer;text-decoration:none;}.lk-course-share__btn:hover{background:rgba(255,255,255,.18);}.lk-course-share__btn.is-copied{background:#16a34a;border-color:#16a34a;}

@@ -1,0 +1,46 @@
+/**
+ * LearnKit — students list.
+ */
+
+.lk-stu-toolbar{display:flex;align-items:center;gap:10px;}
+.lk-stu-filter-wrap{position:relative;}
+.lk-stu-filter-btn{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 12px;border:1px solid var(--lk-border,#e5e7eb);border-radius:7px;background:#fff;color:#374151;font-size:13px;font-weight:500;cursor:pointer;transition:border-color .12s,color .12s;}
+.lk-stu-filter-btn:hover{border-color:#6c5ce7;color:#6c5ce7;}
+.lk-stu-filter-btn.is-active{border-color:#6c5ce7;color:#6c5ce7;background:#f5f3ff;}
+.lk-stu-filter-count{display:inline-flex;align-items:center;justify-content:center;min-width:18px;height:18px;padding:0 6px;border-radius:999px;background:#6c5ce7;color:#fff;font-size:11px;font-weight:700;}
+.lk-stu-filter-pop{position:fixed;width:300px;max-width:calc(100vw - 24px);max-height:calc(100vh - 100px);overflow-y:auto;background:#fff;border:1px solid var(--lk-border,#e5e7eb);border-radius:10px;box-shadow:0 16px 36px rgba(15,23,42,.14);padding:14px;z-index:99999;}
+.lk-stu-filter-pop[hidden]{display:none;}
+.lk-stu-filter-row{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;}
+.lk-stu-filter-row label{font-size:11.5px;font-weight:600;color:#475569;text-transform:uppercase;letter-spacing:.4px;}
+.lk-stu-filter-row select,.lk-stu-filter-row input[type=date]{height:32px;padding:4px 8px;border:1px solid #d1d5db;border-radius:6px;font-size:13px;width:100%;box-sizing:border-box;background:#fff;color:#0f172a;}
+.lk-stu-filter-row select:focus,.lk-stu-filter-row input[type=date]:focus{border-color:#6c5ce7;outline:none;}
+.lk-stu-filter-dates{display:flex;align-items:center;gap:6px;}
+.lk-stu-filter-dates span{color:#94a3b8;font-size:12px;}
+.lk-stu-filter-actions{display:flex;align-items:center;justify-content:space-between;margin-top:6px;padding-top:10px;border-top:1px solid #f3f4f6;}
+.lk-stu-filter-reset{font-size:12.5px;color:#64748b;text-decoration:none;}
+.lk-stu-filter-reset:hover{color:#0f172a;}
+
+.lk-dots-menu a.is-disabled{opacity:.5;pointer-events:none;cursor:not-allowed;}
+
+/* Lightweight loading modal — used by row actions that need a quick AJAX
+ * round-trip before opening a real picker (Assign Certificate, etc.). The
+ * modal appears INSTANTLY so the admin gets immediate feedback while the
+ * data loads in the background. */
+.lk-stu-loading-modal {
+	position: fixed; inset: 0; z-index: 100000;
+	display: flex; align-items: center; justify-content: center;
+	background: rgba(15, 23, 42, .55);
+	padding: 24px;
+}
+.lk-stu-loading-modal__dialog {
+	background: #fff; border-radius: 12px;
+	box-shadow: 0 24px 60px rgba(0, 0, 0, .18);
+	padding: 28px 32px;
+	min-width: 280px; max-width: 420px;
+	text-align: center;
+}
+.lk-stu-loading-modal .lk-modal-spinner { padding: 6px 0 4px; }
+.lk-stu-loading-modal__label { margin: 10px 0 0; color: #64748b; font-size: 13px; }
+.lk-stu-loading-modal__error { color: #991b1b; }
+.lk-stu-loading-modal__err-msg { margin: 0 0 14px; font-size: 13.5px; }
+.lk-stu-loading-modal__err-actions { display: flex; gap: 8px; justify-content: center; }

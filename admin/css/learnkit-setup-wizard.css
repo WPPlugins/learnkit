@@ -1,0 +1,203 @@
+/**
+ * LearnKit — Setup Wizard styles.
+ * Enqueued only on the Setup Wizard page (admin.php?page=learnkit-setup).
+ *
+ * @package LearnKit
+ */
+
+/* Page shell */
+.lk-wizard-page .lk-main-card {
+	border: 1px solid #e5e7eb;
+	border-radius: 14px;
+	box-shadow: 0 8px 28px rgba(17,24,39,.05);
+	overflow: hidden;
+	background: #fff;
+}
+.lk-wizard-page .lk-card-page-header {
+	background: linear-gradient(135deg, #f5f3ff 0%, #eff6ff 100%);
+	border-bottom: 1px solid #e5e7eb;
+	padding: 22px 26px;
+}
+.lk-wizard-page .lk-page-title {
+	font-size: 22px;
+	font-weight: 700;
+	margin: 0;
+	color: #111827;
+	display: flex; align-items: center; gap: 10px;
+}
+.lk-wizard-page .lk-page-title::before {
+	content: "\1F680";
+	font-size: 22px;
+}
+
+/* Stepper */
+.lk-wizard-stepper {
+	display: flex; align-items: center; gap: 10px;
+	padding: 22px 26px 10px;
+	background: #fff;
+}
+.lk-wizard-step {
+	display: flex; align-items: center; gap: 10px;
+	opacity: .55; transition: opacity .2s;
+}
+.lk-wizard-step--active, .lk-wizard-step--done { opacity: 1; }
+.lk-wizard-step-num {
+	width: 32px; height: 32px; border-radius: 50%;
+	background: #e5e7eb; color: #4b5563;
+	display: flex; align-items: center; justify-content: center;
+	font-weight: 700; font-size: 14px;
+	box-shadow: 0 0 0 4px rgba(0,0,0,0);
+	transition: all .2s;
+}
+.lk-wizard-step--active .lk-wizard-step-num {
+	background: #6c5ce7; color: #fff;
+	box-shadow: 0 0 0 4px rgba(108,92,231,.15);
+}
+.lk-wizard-step--done .lk-wizard-step-num {
+	background: #10b981; color: #fff;
+	font-size: 0;
+}
+.lk-wizard-step--done .lk-wizard-step-num::before {
+	content: "\2713"; font-size: 16px;
+}
+.lk-wizard-step-label { font-weight: 600; font-size: 13px; color: #111827; }
+.lk-wizard-step:not(.lk-wizard-step--active):not(.lk-wizard-step--done) .lk-wizard-step-label {
+	color: #6b7280;
+}
+.lk-wizard-step-sep {
+	flex: 1; height: 2px;
+	background: #e5e7eb;
+	border-radius: 2px;
+	min-width: 20px;
+}
+
+/* Panes — pane 1 is the visible default; 2 and 3 start hidden via CSS so
+ * the page never flashes the wrong step before JS attaches. */
+.lk-wizard-pane { padding: 18px 26px 26px; }
+.lk-wizard-pane[data-pane="2"],
+.lk-wizard-pane[data-pane="3"] { display: none; }
+.lk-wizard-pane h2 {
+	font-size: 17px; font-weight: 700;
+	margin: 0 0 6px; color: #111827;
+}
+.lk-wizard-pane > p { margin: 0 0 18px; color: #6b7280; font-size: 13px; }
+
+.lk-wizard-label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 6px;
+	font-size: 13px;
+	color: #374151;
+}
+.lk-wizard-pane input[type="text"],
+.lk-wizard-pane input[type="email"],
+.lk-wizard-pane select {
+	width: 100%;
+	padding: 9px 12px;
+	font-size: 14px;
+	border: 1px solid #d1d5db;
+	border-radius: 8px;
+	background: #fff;
+	transition: border-color .15s, box-shadow .15s;
+	box-shadow: none;
+}
+.lk-wizard-pane input[type="text"]:focus,
+.lk-wizard-pane input[type="email"]:focus,
+.lk-wizard-pane select:focus {
+	outline: none;
+	border-color: #6c5ce7;
+	box-shadow: 0 0 0 3px rgba(108,92,231,.15);
+}
+
+.lk-wizard-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 16px;
+}
+.lk-wizard-actions {
+	display: flex; justify-content: flex-end; gap: 10px;
+	margin-top: 22px;
+}
+
+/* Page rows on step 3 */
+.lk-page-modal-row {
+	display: flex; align-items: center; gap: 14px;
+	padding: 14px 16px;
+	border: 1px solid #e5e7eb;
+	border-radius: 10px;
+	margin-bottom: 10px;
+	background: #fff;
+}
+.lk-page-modal-row--done {
+	border-color: #bbf7d0;
+	background: #f0fdf4;
+}
+.lk-page-modal-icon { font-size: 22px; }
+.lk-page-modal-meta { flex: 1; }
+.lk-page-modal-title { font-weight: 600; color: #111827; font-size: 14px; }
+.lk-page-modal-desc  { font-size: 12px; color: #6b7280; }
+.lk-page-modal-link  {
+	font-size: 12px; color: #6c5ce7; text-decoration: none;
+}
+.lk-page-modal-link:hover { text-decoration: underline; }
+
+.lk-wiz-create-btn {
+	background: #6c5ce7; color: #fff; border: none;
+	padding: 7px 14px; border-radius: 6px; cursor: pointer;
+	font-weight: 600; font-size: 12.5px;
+}
+.lk-wiz-create-btn:hover { background: #5849d6; }
+.lk-wiz-create-btn:disabled { background: #c7c2f0; cursor: not-allowed; }
+
+.lk-wiz-done-badge {
+	background: #10b981; color: #fff;
+	padding: 4px 10px; border-radius: 999px;
+	font-size: 12px; font-weight: 600;
+}
+
+.lk-wiz-module-label {
+	display: inline-block;
+	background: #eef2ff; color: #4338ca;
+	padding: 2px 8px; border-radius: 999px;
+	font-size: 11px; font-weight: 700;
+	letter-spacing: .3px; text-transform: uppercase;
+	margin: 18px 0 8px;
+}
+
+/* Page-creation inline progress bar */
+#lk-wiz-create-progress { margin: -8px 0 18px; }
+#lk-wiz-create-progress[hidden] { display: none; }
+.lk-wiz-prog-header {
+	display: flex; justify-content: space-between; align-items: baseline;
+	margin-bottom: 6px;
+}
+#lk-wiz-prog-label { font-size: 12.5px; font-weight: 600; color: #374151; }
+#lk-wiz-prog-count { font-size: 12px; color: #6b7280; }
+.lk-wiz-prog-track {
+	height: 8px; background: #e5e7eb;
+	border-radius: 999px; overflow: hidden;
+}
+.lk-wiz-prog-fill {
+	height: 100%; width: 0%; background: #6c5ce7;
+	border-radius: 999px;
+	transition: width .35s ease;
+}
+.lk-wiz-prog-fill.is-done { background: #10b981; }
+
+/* Toggle row */
+.lk-wiz-toggle-row {
+	display: flex; align-items: center; gap: 10px;
+	padding: 12px 14px;
+	background: #f9fafb;
+	border: 1px solid #e5e7eb;
+	border-radius: 8px;
+	margin-top: 16px;
+	cursor: pointer;
+}
+.lk-wiz-toggle-row:hover { background: #f3f4f6; }
+.lk-wiz-toggle-row input[type="checkbox"] { margin: 0; }
+
+@media (max-width: 640px) {
+	.lk-wizard-grid { grid-template-columns: 1fr; }
+	.lk-wizard-step-label { display: none; }
+}

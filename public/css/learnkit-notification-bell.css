@@ -1,0 +1,20 @@
+/**
+ * LearnKit — notification bell in the toolbar. Every selector is LearnKit's own toolbar node or class.
+ */
+#wp-admin-bar-lk-notifications > .ab-item { font-size: 16px; padding: 0 10px; }
+#wp-admin-bar-lk-notifications .lk-notif-bell-icon { font: normal 20px/1 dashicons; width: 20px; height: 20px; margin-top: 6px; vertical-align: top; }
+#wp-admin-bar-lk-notif-panel { padding: 0 !important; }
+#wp-admin-bar-lk-notif-panel > .ab-item { padding: 0 !important; display: block !important; }
+.lk-notif-panel { width: 320px; background: #fff; border: 1px solid #e0e0e0; border-radius: 0 0 8px 8px; max-height: 400px; overflow-y: auto; box-shadow: 0 4px 12px rgba(0, 0, 0, .12); }
+.lk-notif-item { padding: 12px 14px; border-bottom: 1px solid #f0f0f0; display: flex; gap: 10px; align-items: flex-start; cursor: pointer; }
+.lk-notif-item:hover { background: #f9fafb; }
+.lk-notif-item.unread { background: #eff6ff; }
+.lk-notif-item.unread:hover { background: #dbeafe; }
+.lk-notif-dot { width: 8px; height: 8px; border-radius: 50%; background: #3b82f6; flex-shrink: 0; margin-top: 5px; }
+.lk-notif-dot-spacer { width: 8px; flex-shrink: 0; }
+.lk-notif-title { font-size: 12px; font-weight: 600; color: #111; margin: 0 0 2px; }
+.lk-notif-msg { font-size: 11px; color: #555; margin: 0 0 2px; }
+.lk-notif-time { font-size: 10px; color: #aaa; }
+.lk-notif-empty { padding: 20px; text-align: center; color: #888; font-size: 12px; }
+.lk-notif-footer { padding: 10px; text-align: center; border-top: 1px solid #f0f0f0; }
+.lk-notif-footer a { font-size: 12px; color: #3b82f6; text-decoration: none; }

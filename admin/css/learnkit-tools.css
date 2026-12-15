@@ -1,0 +1,101 @@
+/**
+ * LearnKit — Tools page.
+ */
+
+/* ── Tools Hub Styles ──────────────────────────────────────────────────────── */
+.lk-tools-page { max-width: 1200px; }
+
+.lk-tools-header { margin-bottom: 28px; }
+.lk-tools-title  { font-size: 22px; font-weight: 700; color: #1a1a2e; margin: 0 0 4px; }
+.lk-tools-subtitle { font-size: 14px; color: #6b7280; margin: 0; }
+
+.lk-tools-empty {
+	text-align: center;
+	padding: 60px 24px;
+	background: #fff;
+	border-radius: 12px;
+	box-shadow: 0 1px 6px rgba(0,0,0,.06);
+}
+.lk-tools-empty p { font-size: 15px; color: #6b7280; margin: 16px 0 20px; }
+
+.lk-tools-section { margin-bottom: 36px; }
+.lk-tools-section-title {
+	font-size: 13px;
+	font-weight: 700;
+	text-transform: uppercase;
+	letter-spacing: .06em;
+	color: #374151;
+	border-left: 3px solid #6366f1;
+	padding-left: 10px;
+	margin: 0 0 14px;
+}
+
+.lk-tools-grid {
+	display: grid;
+	grid-template-columns: repeat( auto-fill, minmax( 260px, 1fr ) );
+	gap: 12px;
+}
+
+.lk-tool-card {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	background: #fff;
+	border: 1px solid #e5e7eb;
+	border-radius: 10px;
+	padding: 16px 14px;
+	text-decoration: none;
+	transition: box-shadow .15s, border-color .15s, transform .15s;
+	cursor: pointer;
+}
+.lk-tool-card:hover {
+	box-shadow: 0 4px 16px rgba(0,0,0,.08);
+	border-color: #c7d2fe;
+	transform: translateY(-1px);
+	text-decoration: none;
+}
+
+.lk-tool-card__icon {
+	width: 44px;
+	height: 44px;
+	border-radius: 10px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+}
+
+.lk-tool-card__body {
+	flex: 1;
+	min-width: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+}
+
+.lk-tool-card__name {
+	font-size: 14px;
+	font-weight: 600;
+	color: #111827;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.lk-tool-card__desc {
+	font-size: 12px;
+	color: #6b7280;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.lk-tool-card__arrow {
+	color: #9ca3af;
+	flex-shrink: 0;
+	transition: color .15s, transform .15s;
+}
+.lk-tool-card:hover .lk-tool-card__arrow {
+	color: #6366f1;
+	transform: translateX(2px);
+}

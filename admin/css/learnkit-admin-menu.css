@@ -1,0 +1,33 @@
+/**
+ * LearnKit — admin sidebar menu: "new" badge, group separator, Add-ons highlight.
+ * Loaded on every wp-admin page for users who see the LearnKit menu.
+ */
+
+/* ── LearnKit "new" badge ─────────────────────────────────────── */
+.lk-menu-new-badge {
+	display: inline-block;
+	background: #f44;
+	color: #fff;
+	font-size: 9px;
+	font-weight: 700;
+	line-height: 1;
+	padding: 2px 5px;
+	border-radius: 8px;
+	vertical-align: middle;
+	margin-left: 4px;
+	text-transform: uppercase;
+	letter-spacing: .4px;
+}
+
+/* Visual separator before "Question & Answer" (the module-management block) */
+#adminmenu #toplevel_page_learnkit li:has(> a[href$="page=learnkit-qa"]) {
+	border-top: 1px solid rgba(255,255,255,.08);
+	margin-top: 6px;
+	padding-top: 6px;
+}
+
+/* ── Add-ons menu item — red so it stands out ─────────────────── */
+#adminmenu a[href$="page=learnkit-addons"],
+#adminmenu a[href$="page=learnkit-addons"] .wp-menu-name {
+	color: #ff5252 !important;
+}

@@ -1,0 +1,128 @@
+/**
+ * LearnKit — Offline Payment Settings Styles
+ */
+
+/* ── Bank accounts table ─────────────────────────────────────────────── */
+.lk-banks-table {
+	border-collapse: collapse;
+	width: 100%;
+	margin-top: 8px;
+}
+
+.lk-banks-table th,
+.lk-banks-table td {
+	padding: 8px 6px;
+	vertical-align: top;
+}
+
+.lk-banks-table th {
+	font-weight: 600;
+	background: #f9f9f9;
+	white-space: nowrap;
+}
+
+.lk-banks-table th .required {
+	color: #c0392b;
+}
+
+.lk-banks-table td input[type="text"] {
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.lk-banks-table td input.lk-bank-field[data-field="swift"],
+.lk-banks-table td input.lk-bank-field[data-field="iban"] {
+	width: 110px;
+}
+
+/* QR cell */
+.lk-bank-qr-cell {
+	min-width: 110px;
+}
+
+.lk-bank-qr-thumb {
+	display: block;
+	width: 64px;
+	height: 64px;
+	object-fit: contain;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	margin-bottom: 6px;
+}
+
+.lk-bank-qr-btns {
+	display: flex;
+	gap: 4px;
+	flex-wrap: wrap;
+}
+
+.lk-bank-qr-btns .button {
+	font-size: 11px;
+	padding: 2px 8px;
+	min-height: 26px;
+	height: 26px;
+	line-height: 22px;
+}
+
+.lk-bank-delete-row {
+	color: #c0392b !important;
+	border-color: #c0392b !important;
+	font-weight: 700;
+}
+
+.lk-bank-delete-row:hover {
+	background: #fdf0ee !important;
+}
+
+.lk-bank-qr-remove.hidden {
+	display: none !important;
+}
+
+/* ── Page Generator (General settings) ───────────────────────────────── */
+.lk-gen-pages-bar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px;
+	margin-top: 8px;
+}
+
+.lk-gen-list {
+	margin: 8px 0 0 0;
+	padding: 0;
+	list-style: none;
+	font-size: 13px;
+	width: 100%;
+}
+
+.lk-gen-list li {
+	padding: 2px 0;
+}
+
+#lk-gen-status {
+	display: block;
+	width: 100%;
+}
+
+/* ── Status badges ────────────────────────────────────────────────────── */
+.lk-badge {
+	display: inline-block;
+	padding: 2px 10px;
+	border-radius: 3px;
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: .04em;
+}
+
+.lk-badge-active {
+	background: #d4edda;
+	color: #155724;
+	border: 1px solid #c3e6cb;
+}
+
+.lk-badge-inactive {
+	background: #f8d7da;
+	color: #721c24;
+	border: 1px solid #f5c6cb;
+}

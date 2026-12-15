@@ -1,0 +1,21 @@
+/**
+ * LearnKit — General settings.
+ */
+
+.lk-ae-children .lk-checklist {
+	max-height: 220px;
+	overflow-y: auto;
+	border: 1px solid #e2e8f0;
+	border-radius: 8px;
+	padding: 8px 12px;
+	background: #fff;
+	min-width: 320px;
+}
+.lk-ae-children .lk-checklist__item {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 5px 0;
+	cursor: pointer;
+}
+.lk-ae-children .lk-checklist__item input { margin: 0; }
